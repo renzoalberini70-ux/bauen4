@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /empleado/
+Disallow: /cliente/
+
+Sitemap: https://bauen.com.ar/sitemap.xml

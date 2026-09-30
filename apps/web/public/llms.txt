@@ -1,0 +1,16 @@
+## Pages
+- [($) - BAUEN` : 'Producto - BAUEN'}](/catalogo/:sku): No description available
+- [BAUEN - Importación y distribución de productos desde China](/): Importación y distribución de productos de calidad desde China. Soluciones confiables para tu negocio.
+- [Catálogo de productos - BAUEN](/catalogo): Catálogo completo de tornillería, herrajes, ferretería y accesorios. Precios de lista sin IVA, búsqueda por código y familia.
+- [Consultar clientes - BAUEN](/consultarclientes): Consulta la información de los clientes.
+- [Contacto - BAUEN](/contacto): Ponte en contacto con nuestro equipo de ventas y soporte.
+- [Detalles del pedido - BAUEN](/detallespedido): No description available
+- [Iniciar sesión - BAUEN](/login): Inicia sesión en tu cuenta de BAUEN para acceder a tu panel de control.
+- [Mi cuenta - BAUEN](/micuenta): Gestiona la información de tu cuenta.
+- [Mi panel - BAUEN](/clientedashboard): No description available
+- [Mis pedidos - BAUEN](/mispedidos): Consulta el estado de tus pedidos.
+- [Página no encontrada - BAUEN](/*): No description available
+- [Panel de administración - BAUEN](/admindashboard): No description available
+- [Panel de empleado - BAUEN](/empleadodashboard): No description available
+- [Registrarse - BAUEN](/signup): Crea tu cuenta en BAUEN para comenzar a realizar pedidos.
+- [Sobre Nosotros - BAUEN](/sobre-nosotros): Conoce la historia, misión y visión detrás de BAUEN, tu socio estratégico en importaciones.
