@@ -10,7 +10,7 @@ import LoadingSpinner from '@/components/LoadingSpinner.jsx';
 import ErrorAlert from '@/components/ErrorAlert.jsx';
 import supabase from '@/lib/supabaseClient';
 import { format } from 'date-fns';
-import { ArrowLeft, Download } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 
 const DetallesPedidoPage = () => {
   const { id } = useParams();
@@ -204,10 +204,7 @@ const DetallesPedidoPage = () => {
               </CardContent>
             </Card>
 
-            <Button variant="outline" className="w-full transition-all duration-200 active:scale-[0.98]">
-              <Download className="w-4 h-4 mr-2" />
-              Descargar factura
-            </Button>
+            
           </div>
         </main>
       </div>

@@ -2710,3 +2710,446 @@
 ## 2026-10-01 00:58:53.150Z click
 - element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"www.comercialdelplatasrl.com"}
 
+## 2026-10-01 00:59:48.127Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Salir"}
+
+## 2026-10-01 00:59:48.552Z navigate
+- url: http://localhost:3001/
+- via: pushState
+
+## 2026-10-01 00:59:56.879Z click
+- element: {"tag":"p","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Con más de 30 años de experiencia en importación y distribución, ofrecemos soluciones confiables y productos de calidad para tu negocio."}
+
+## 2026-10-01 00:59:57.135Z click
+- element: {"tag":"p","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Con más de 30 años de experiencia en importación y distribución, ofrecemos soluciones confiables y productos de calidad para tu negocio."}
+
+## 2026-10-01 00:59:59.951Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Importación directa desde ChinaAcceso a productos de calidad con precios competitivos directamente desde fabricantes chinos."}
+
+## 2026-10-01 01:00:00.199Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Importación directa desde ChinaAcceso a productos de calidad con precios competitivos directamente desde fabricantes chinos."}
+
+## 2026-10-01 01:00:54.871Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Catálogo"}
+
+## 2026-10-01 01:00:54.871Z navigate
+- url: http://localhost:3001/catalogo
+- via: pushState
+
+## 2026-10-01 01:00:58.032Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:00:58.071Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:13.359Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Catálogo de ProductosTornillería, herrajes, ferretería y accesorios. Buscá por nombre o por el código de 6 dígitos de la lista. Todos los precios son de lista y no incluyen IVA.Más relevantesFiltros36 productos para \"caño\"· Precios sin IVA135062BlancoCaño Al. Extensible P/Baño 2,0mt. LujoHASTA 2,0MT.x12 por bulto$ 15.136,69por unidad · sin IVAUNIAgregar131316BlancoCaño Al. Extensible P/Baño 2,5mt. LujoHASTA 2,4MT.x12 por bulto$ 17.446,89por unidad · sin IVAUNIAgregar135061BlancoCaño Al. Extensible P/Baño ComunHASTA 2,0MT.x12 por bulto$ 11.640,54por unidad · sin IVAUNIAgregar135060NaturalCaño Al. Extensible P/Baño ComunHASTA 2,0MT.x12 por bulto$ 8.656,92por unidad · sin IVAUNIAgregar115325Cano de Acero Extensible P/Bano PREMIUM 140-260cmInoxidablex30 por bulto$ 14.419,33por unidad · sin IVAUNIAgregar115267Cano de Acero Extensible P/Bano PREMIUM 140-260cmPVC Blancox30 por bulto$ 15.542,91por unidad · sin IVAUNIAgregar115327Cano de Acero Extensible P/Bano STANDARD 110-200cmInoxidablex60 por bulto$ 7.865,09por unidad · sin IVAUNIAgregar115326Cano de Acero Extensible P/Bano STANDARD 110-200cmPVC Blancox60 por bulto$ 8.175,55por unidad · sin IVAUNIAgregar135102AmarilloCaño de Hierro Oval P/Placard x3,00mt.x10 por bulto$ 8.289,08por unidad · sin IVAUNIAgregar135101AzulCaño de Hierro Oval P/Placard x3,00mt.x10 por bulto$ 8.289,08por unidad · sin IVAUNIAgregar126715CromadoCaño de Hierro Oval P/Placard x3,00mt.x10 por bulto$ 8.156,52por unidad · sin IVAUNIAgregar135130Cincado Dor.Caño de Hierro para Cortina Liviano5/8x80 por bulto$ 1.670,16por metro · sin IVAMTSAgregar135104Cincado Dor.Caño de Hierro para Cortina Liviano1/2x120 por bulto$ 1.541,78por metro · sin IVAMTSAgregar123797NegroRegaton Ranurados 1/2 Caña1\"-25mmx50 por bulto$ 108,95por unidad · sin IVAUNIAgregar101977NegroRegaton Ranurados 1/2 Caña7/8\"-22mmx50 por bulto$ 108,13por unidad · sin IVAUNIAgregar101976NegroRegaton Ranurados 1/2 Caña3/4\"-19mmx50 por bulto$ 109,80por unidad · sin IVAUNIAgregar135087DoradoTermi..."}
+
+## 2026-10-01 01:01:20.527Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:23.183Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:32.214Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:33.329Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:40.528Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"tornil","valueLength":6,"text":""}
+
+## 2026-10-01 01:01:40.528Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"tornil","valueLength":6,"text":""}
+
+## 2026-10-01 01:01:40.583Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Agregar"}
+
+## 2026-10-01 01:01:44.744Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"tornil","valueLength":6,"text":""}
+
+## 2026-10-01 01:01:45.119Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"tornil","valueLength":6,"text":""}
+
+## 2026-10-01 01:01:47.655Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","label":"Buscar por nombre o código (ej. 128490, tornillo trompeta)","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:47.727Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Iniciar sesión"}
+
+## 2026-10-01 01:01:47.728Z navigate
+- url: http://localhost:3001/login
+- via: pushState
+
+## 2026-10-01 01:01:48.591Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:48.655Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:52.595Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:52.855Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"tgonzalezeterovich@gmail.com","valueLength":28,"text":""}
+
+## 2026-10-01 01:01:52.856Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=0]","valueLength":0,"text":""}
+
+## 2026-10-01 01:01:52.857Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=7]","valueLength":7,"text":""}
+
+## 2026-10-01 01:01:52.857Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=7]","valueLength":7,"text":""}
+
+## 2026-10-01 01:01:53.472Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"tgonzalezeterovich@gmail.com","valueLength":28,"text":""}
+
+## 2026-10-01 01:01:53.527Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"submit","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Iniciar sesión"}
+
+## 2026-10-01 01:01:53.528Z submit
+- action: http://localhost:3001/login
+- fields: [{"label":"Email","type":"email","value":"tgonzalezeterovich@gmail.com","length":28,"redacted":false},{"label":"Contraseña","type":"password","value":"[redacted:length=7]","length":7,"redacted":true},{"label":"[submit]","type":"submit","value":"","length":0,"redacted":false}]
+
+## 2026-10-01 01:01:54.350Z navigate
+- url: http://localhost:3001/cliente/dashboard
+- via: pushState
+
+## 2026-10-01 01:03:56.855Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":""}
+
+## 2026-10-01 01:03:56.855Z navigate
+- url: http://localhost:3001/
+- via: pushState
+
+## 2026-10-01 01:03:56.859Z navigate
+- url: http://localhost:3001/login
+- via: replaceState
+
+## 2026-10-01 01:03:56.867Z navigate
+- url: http://localhost:3001/login
+- via: replaceState
+
+## 2026-10-01 01:03:57.599Z click
+- element: {"tag":"form","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"EmailContraseña¿Olvidaste tu contraseña?Iniciar sesión¿No tienes cuenta? Regístrate aquí"}
+
+## 2026-10-01 01:03:57.759Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:03:57.823Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:04:00.393Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:04:00.582Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"tgonzalezeterovich@gmail.com","valueLength":28,"text":""}
+
+## 2026-10-01 01:04:00.583Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=0]","valueLength":0,"text":""}
+
+## 2026-10-01 01:04:00.583Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=7]","valueLength":7,"text":""}
+
+## 2026-10-01 01:04:00.583Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=7]","valueLength":7,"text":""}
+
+## 2026-10-01 01:04:01.152Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"tgonzalezeterovich@gmail.com","valueLength":28,"text":""}
+
+## 2026-10-01 01:04:01.207Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"submit","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Iniciar sesión"}
+
+## 2026-10-01 01:04:01.207Z submit
+- action: http://localhost:3001/login
+- fields: [{"label":"Email","type":"email","value":"tgonzalezeterovich@gmail.com","length":28,"redacted":false},{"label":"Contraseña","type":"password","value":"[redacted:length=7]","length":7,"redacted":true},{"label":"[submit]","type":"submit","value":"","length":0,"redacted":false}]
+
+## 2026-10-01 01:04:01.859Z navigate
+- url: http://localhost:3001/
+- via: pushState
+
+## 2026-10-01 01:04:19.175Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"© 2026 Comercial del Plata SRL — BAUEN. Todos los derechos reservados."}
+
+## 2026-10-01 01:04:19.423Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"© 2026 Comercial del Plata SRL — BAUEN. Todos los derechos reservados."}
+
+## 2026-10-01 01:04:20.239Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"BAUEN es la marca comercial de Comercial del Plata SRL, distribuidor mayorista con más de 30 años de trayectoria.Herrajes · Ferretería · Abrasivos · Adhesivos · Bulonería · CortineríaAntonio Crespo 1744 - Parana, Entre RíosEnlaces rápidosInicioCatálogoSobre nosotrosContactoContacto0343 4330-066343 610-0933 · pago a proveedoresWhatsApp: 343-5-235781ventas@comercialdelplatasrl.comwww.comercialdelplatasrl.comfFacebook: ComercialdelPlataSRL© 2026 Comercial del Plata SRL — BAUEN. Todos los derechos reservados."}
+
+## 2026-10-01 01:04:24.103Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"343 610-0933"}
+
+## 2026-10-01 01:04:27.831Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"WhatsApp: 343-5-235781"}
+
+## 2026-10-01 01:04:54.359Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Crear cuenta"}
+
+## 2026-10-01 01:04:54.360Z navigate
+- url: http://localhost:3001/signup
+- via: pushState
+
+## 2026-10-01 01:04:57.345Z navigate
+- url: http://localhost:3001/
+- via: popstate
+
+## 2026-10-01 01:04:58.823Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Salir"}
+
+## 2026-10-01 01:04:59.056Z navigate
+- url: http://localhost:3001/
+- via: pushState
+
+## 2026-10-01 01:04:59.879Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Iniciar sesión"}
+
+## 2026-10-01 01:04:59.879Z navigate
+- url: http://localhost:3001/login
+- via: pushState
+
+## 2026-10-01 01:05:01.912Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:01.975Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:05.623Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:07.255Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:10.093Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:10.224Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"renzoalberini70@gmail.com","valueLength":25,"text":""}
+
+## 2026-10-01 01:05:10.225Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=0]","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:10.225Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=11]","valueLength":11,"text":""}
+
+## 2026-10-01 01:05:10.226Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=11]","valueLength":11,"text":""}
+
+## 2026-10-01 01:05:10.992Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"renzoalberini70@gmail.com","valueLength":25,"text":""}
+
+## 2026-10-01 01:05:11.063Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"submit","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Iniciar sesión"}
+
+## 2026-10-01 01:05:11.064Z submit
+- action: http://localhost:3001/login
+- fields: [{"label":"Email","type":"email","value":"renzoalberini70@gmail.com","length":25,"redacted":false},{"label":"Contraseña","type":"password","value":"[redacted:length=11]","length":11,"redacted":true},{"label":"[submit]","type":"submit","value":"","length":0,"redacted":false}]
+
+## 2026-10-01 01:05:11.637Z navigate
+- url: http://localhost:3001/admin/dashboard
+- via: pushState
+
+## 2026-10-01 01:05:21.840Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Productos"}
+
+## 2026-10-01 01:05:21.840Z navigate
+- url: http://localhost:3001/admin/productos
+- via: pushState
+
+## 2026-10-01 01:05:29.223Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Nuevo producto"}
+
+## 2026-10-01 01:05:29.261Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":null,"id":"sku","placeholder":"128490","label":"Código / SKU *","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:05:35.663Z click
+- element: {"tag":"div","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":""}
+
+## 2026-10-01 01:05:38.745Z navigate
+- url: http://localhost:3001/admin/categorias
+- via: replaceState
+
+## 2026-10-01 01:05:38.799Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r23l:-trigger-categorias","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Categorías"}
+
+## 2026-10-01 01:05:40.319Z navigate
+- url: http://localhost:3001/admin/clientes
+- via: replaceState
+
+## 2026-10-01 01:05:40.383Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r25f:-trigger-clientes","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Clientes"}
+
+## 2026-10-01 01:05:42.208Z navigate
+- url: http://localhost:3001/admin/pedidos
+- via: replaceState
+
+## 2026-10-01 01:05:42.311Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r25u:-trigger-pedidos","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Solicitudes"}
+
+## 2026-10-01 01:05:45.160Z navigate
+- url: http://localhost:3001/admin/usuarios
+- via: replaceState
+
+## 2026-10-01 01:05:45.247Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r27k:-trigger-usuarios","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Usuarios"}
+
+## 2026-10-01 01:05:45.776Z navigate
+- url: http://localhost:3001/admin/pedidos
+- via: replaceState
+
+## 2026-10-01 01:05:45.864Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r29o:-trigger-pedidos","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Solicitudes"}
+
+## 2026-10-01 01:05:47.081Z click
+- element: {"tag":"html","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"\n\t\timport { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;\n\n\t\t\n\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\tPanel de administración - BAUEN\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\tconst SITE_PAGES_ENDPOINT = '/__horizons/site-pages';\n\nconst OUTGOING_SITE_PAGES_MESSAGE = 'sitePages';\nconst INCOMING_REQUEST_SITE_PAGES_MESSAGE = 'request-site-pages';\n\nconst ALLOWED_PARENT_ORIGINS = [\n\t'https://horizons.hostinger.com',\n\t'https://horizons.hostinger.dev',\n\t'https://horizons-frontend-local.hostinger.dev',\n\t'http://localhost:4000',\n];\n\nfunction postSitePages(pages) {\n\tlet parentOrigin = window.location.ancestorOrigins?.[0];\n\tif (!parentOrigin && document.referrer) {\n\t\ttry {\n\t\t\tparentOrigin = new URL(document.referrer).origin;\n\t\t} catch {}\n\t}\n\tif (parentOrigin && ALLOWED_PARENT_ORIGINS.includes(parentOrigin)) {\n\t\twindow.parent.postMessage({ type: OUTGOING_SITE_PAGES_MESSAGE, payload: { pages } }, parentOrigin);\n\t}\n}\n\nasync function sendSitePagesToParent() {\n\tif (window.self === window.top) {\n\t\treturn;\n\t}\n\n\ttry {\n\t\tconst response = await fetch(SITE_PAGES_ENDPOINT);\n\t\tif (!response.ok) {\n\t\t\tthrow new Error(`HTTP ${response.status}`);\n\t\t}\n\t\tpostSitePages(await response.json());\n\t} catch (error) {\n\t\tconsole.error('[site-pages] Failed to send site pages to parent:', error);\n\t}\n}\n\nif (window.self !== window.top) {\n\twindow.addEventListener('load', sendSitePagesToParent);\n\twindow.addEventListener('message', (event) => {\n\t\tif (event.data?.type === INCOMING_REQUEST_SITE_PAGES_MESSAGE) {\n\t\t\tsendSitePagesToParent();\n\t\t}\n\t});\n}\n\n\t\t\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id] {\n\t\tcursor: default !important;\n\t\toverflow-wrap: anywhere;\n\t}\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id][contenteditable=\"true\"],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id][contenteditable=\"true\"] {\n\t\toutline: 1px solid #673DE..."}
+
+## 2026-10-01 01:05:48.442Z click
+- element: {"tag":"html","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"\n\t\timport { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;\n\n\t\t\n\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\tPanel de administración - BAUEN\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\tconst SITE_PAGES_ENDPOINT = '/__horizons/site-pages';\n\nconst OUTGOING_SITE_PAGES_MESSAGE = 'sitePages';\nconst INCOMING_REQUEST_SITE_PAGES_MESSAGE = 'request-site-pages';\n\nconst ALLOWED_PARENT_ORIGINS = [\n\t'https://horizons.hostinger.com',\n\t'https://horizons.hostinger.dev',\n\t'https://horizons-frontend-local.hostinger.dev',\n\t'http://localhost:4000',\n];\n\nfunction postSitePages(pages) {\n\tlet parentOrigin = window.location.ancestorOrigins?.[0];\n\tif (!parentOrigin && document.referrer) {\n\t\ttry {\n\t\t\tparentOrigin = new URL(document.referrer).origin;\n\t\t} catch {}\n\t}\n\tif (parentOrigin && ALLOWED_PARENT_ORIGINS.includes(parentOrigin)) {\n\t\twindow.parent.postMessage({ type: OUTGOING_SITE_PAGES_MESSAGE, payload: { pages } }, parentOrigin);\n\t}\n}\n\nasync function sendSitePagesToParent() {\n\tif (window.self === window.top) {\n\t\treturn;\n\t}\n\n\ttry {\n\t\tconst response = await fetch(SITE_PAGES_ENDPOINT);\n\t\tif (!response.ok) {\n\t\t\tthrow new Error(`HTTP ${response.status}`);\n\t\t}\n\t\tpostSitePages(await response.json());\n\t} catch (error) {\n\t\tconsole.error('[site-pages] Failed to send site pages to parent:', error);\n\t}\n}\n\nif (window.self !== window.top) {\n\twindow.addEventListener('load', sendSitePagesToParent);\n\twindow.addEventListener('message', (event) => {\n\t\tif (event.data?.type === INCOMING_REQUEST_SITE_PAGES_MESSAGE) {\n\t\t\tsendSitePagesToParent();\n\t\t}\n\t});\n}\n\n\t\t\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id] {\n\t\tcursor: default !important;\n\t\toverflow-wrap: anywhere;\n\t}\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id][contenteditable=\"true\"],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id][contenteditable=\"true\"] {\n\t\toutline: 1px solid #673DE..."}
+
+## 2026-10-01 01:05:49.409Z click
+- element: {"tag":"html","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"\n\t\timport { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;\n\n\t\t\n\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\tPanel de administración - BAUEN\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\tconst SITE_PAGES_ENDPOINT = '/__horizons/site-pages';\n\nconst OUTGOING_SITE_PAGES_MESSAGE = 'sitePages';\nconst INCOMING_REQUEST_SITE_PAGES_MESSAGE = 'request-site-pages';\n\nconst ALLOWED_PARENT_ORIGINS = [\n\t'https://horizons.hostinger.com',\n\t'https://horizons.hostinger.dev',\n\t'https://horizons-frontend-local.hostinger.dev',\n\t'http://localhost:4000',\n];\n\nfunction postSitePages(pages) {\n\tlet parentOrigin = window.location.ancestorOrigins?.[0];\n\tif (!parentOrigin && document.referrer) {\n\t\ttry {\n\t\t\tparentOrigin = new URL(document.referrer).origin;\n\t\t} catch {}\n\t}\n\tif (parentOrigin && ALLOWED_PARENT_ORIGINS.includes(parentOrigin)) {\n\t\twindow.parent.postMessage({ type: OUTGOING_SITE_PAGES_MESSAGE, payload: { pages } }, parentOrigin);\n\t}\n}\n\nasync function sendSitePagesToParent() {\n\tif (window.self === window.top) {\n\t\treturn;\n\t}\n\n\ttry {\n\t\tconst response = await fetch(SITE_PAGES_ENDPOINT);\n\t\tif (!response.ok) {\n\t\t\tthrow new Error(`HTTP ${response.status}`);\n\t\t}\n\t\tpostSitePages(await response.json());\n\t} catch (error) {\n\t\tconsole.error('[site-pages] Failed to send site pages to parent:', error);\n\t}\n}\n\nif (window.self !== window.top) {\n\twindow.addEventListener('load', sendSitePagesToParent);\n\twindow.addEventListener('message', (event) => {\n\t\tif (event.data?.type === INCOMING_REQUEST_SITE_PAGES_MESSAGE) {\n\t\t\tsendSitePagesToParent();\n\t\t}\n\t});\n}\n\n\t\t\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id] {\n\t\tcursor: default !important;\n\t\toverflow-wrap: anywhere;\n\t}\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id][contenteditable=\"true\"],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id][contenteditable=\"true\"] {\n\t\toutline: 1px solid #673DE..."}
+
+## 2026-10-01 01:05:50.834Z click
+- element: {"tag":"html","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"\n\t\timport { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;\n\n\t\t\n\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\tPanel de administración - BAUEN\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\t\t\n\n\t\t\n\t\t\n\t\t\n\t\tconst SITE_PAGES_ENDPOINT = '/__horizons/site-pages';\n\nconst OUTGOING_SITE_PAGES_MESSAGE = 'sitePages';\nconst INCOMING_REQUEST_SITE_PAGES_MESSAGE = 'request-site-pages';\n\nconst ALLOWED_PARENT_ORIGINS = [\n\t'https://horizons.hostinger.com',\n\t'https://horizons.hostinger.dev',\n\t'https://horizons-frontend-local.hostinger.dev',\n\t'http://localhost:4000',\n];\n\nfunction postSitePages(pages) {\n\tlet parentOrigin = window.location.ancestorOrigins?.[0];\n\tif (!parentOrigin && document.referrer) {\n\t\ttry {\n\t\t\tparentOrigin = new URL(document.referrer).origin;\n\t\t} catch {}\n\t}\n\tif (parentOrigin && ALLOWED_PARENT_ORIGINS.includes(parentOrigin)) {\n\t\twindow.parent.postMessage({ type: OUTGOING_SITE_PAGES_MESSAGE, payload: { pages } }, parentOrigin);\n\t}\n}\n\nasync function sendSitePagesToParent() {\n\tif (window.self === window.top) {\n\t\treturn;\n\t}\n\n\ttry {\n\t\tconst response = await fetch(SITE_PAGES_ENDPOINT);\n\t\tif (!response.ok) {\n\t\t\tthrow new Error(`HTTP ${response.status}`);\n\t\t}\n\t\tpostSitePages(await response.json());\n\t} catch (error) {\n\t\tconsole.error('[site-pages] Failed to send site pages to parent:', error);\n\t}\n}\n\nif (window.self !== window.top) {\n\twindow.addEventListener('load', sendSitePagesToParent);\n\twindow.addEventListener('message', (event) => {\n\t\tif (event.data?.type === INCOMING_REQUEST_SITE_PAGES_MESSAGE) {\n\t\t\tsendSitePagesToParent();\n\t\t}\n\t});\n}\n\n\t\t\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id] {\n\t\tcursor: default !important;\n\t\toverflow-wrap: anywhere;\n\t}\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-id][contenteditable=\"true\"],\n\t#root[data-edit-mode-enabled=\"true\"] [data-edit-assisted-id][contenteditable=\"true\"] {\n\t\toutline: 1px solid #673DE..."}
+
+## 2026-10-01 01:05:51.376Z navigate
+- url: http://localhost:3001/admin/usuarios
+- via: replaceState
+
+## 2026-10-01 01:05:51.447Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r2bs:-trigger-usuarios","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Usuarios"}
+
+## 2026-10-01 01:05:57.592Z navigate
+- url: http://localhost:3001/admin/importacion
+- via: replaceState
+
+## 2026-10-01 01:05:57.687Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r2fb:-trigger-importacion","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Importar"}
+
+## 2026-10-01 01:06:43.624Z navigate
+- url: http://localhost:3001/admin/usuarios
+- via: replaceState
+
+## 2026-10-01 01:06:43.695Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r2gk:-trigger-usuarios","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Usuarios"}
+
+## 2026-10-01 01:06:46.408Z navigate
+- url: http://localhost:3001/admin/pedidos
+- via: replaceState
+
+## 2026-10-01 01:06:46.495Z click
+- element: {"tag":"main","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Panel de administraciónRenzo, todo el sistema en un solo lugar. Los precios se muestran sin IVA.ResumenProductosCategoríasClientesSolicitudesUsuariosImportarCargando solicitudes..."}
+
+## 2026-10-01 01:06:48.176Z navigate
+- url: http://localhost:3001/admin/clientes
+- via: replaceState
+
+## 2026-10-01 01:06:48.255Z click
+- element: {"tag":"button","role":"tab","ariaLabel":null,"name":null,"type":"button","id":"radix-:r2j3:-trigger-clientes","placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Clientes"}
+
+## 2026-10-01 01:06:51.991Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":""}
+
+## 2026-10-01 01:06:51.991Z navigate
+- url: http://localhost:3001/
+- via: pushState
+
+## 2026-10-01 01:06:51.993Z navigate
+- url: http://localhost:3001/login
+- via: replaceState
+
+## 2026-10-01 01:06:52.002Z navigate
+- url: http://localhost:3001/login
+- via: replaceState
+
+## 2026-10-01 01:06:52.863Z click
+- element: {"tag":"form","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"EmailContraseña¿Olvidaste tu contraseña?Iniciar sesión¿No tienes cuenta? Regístrate aquí"}
+
+## 2026-10-01 01:06:53.024Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:06:53.079Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:06:56.375Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:06:59.699Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:07:01.087Z click
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:07:05.817Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"","valueLength":0,"text":""}
+
+## 2026-10-01 01:07:05.932Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"tgonzalezeterovich@gmail.com","valueLength":28,"text":""}
+
+## 2026-10-01 01:07:05.934Z focus
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=0]","valueLength":0,"text":""}
+
+## 2026-10-01 01:07:05.934Z change
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=7]","valueLength":7,"text":""}
+
+## 2026-10-01 01:07:05.934Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"password","id":"password","placeholder":"••••••••","label":"Contraseña","value":"[redacted:length=7]","valueLength":7,"text":""}
+
+## 2026-10-01 01:07:06.616Z blur
+- element: {"tag":"input","role":null,"ariaLabel":null,"name":null,"type":"email","id":"email","placeholder":"tu@email.com","label":"Email","value":"tgonzalezeterovich@gmail.com","valueLength":28,"text":""}
+
+## 2026-10-01 01:07:06.671Z click
+- element: {"tag":"button","role":null,"ariaLabel":null,"name":null,"type":"submit","id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Iniciar sesión"}
+
+## 2026-10-01 01:07:06.672Z submit
+- action: http://localhost:3001/login
+- fields: [{"label":"Email","type":"email","value":"tgonzalezeterovich@gmail.com","length":28,"redacted":false},{"label":"Contraseña","type":"password","value":"[redacted:length=7]","length":7,"redacted":true},{"label":"[submit]","type":"submit","value":"","length":0,"redacted":false}]
+
+## 2026-10-01 01:07:07.277Z navigate
+- url: http://localhost:3001/
+- via: pushState
+
+## 2026-10-01 01:07:08.887Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Panel"}
+
+## 2026-10-01 01:07:08.887Z navigate
+- url: http://localhost:3001/cliente/dashboard
+- via: pushState
+
+## 2026-10-01 01:07:10.711Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Mis pedidos"}
+
+## 2026-10-01 01:07:10.712Z navigate
+- url: http://localhost:3001/cliente/pedidos
+- via: pushState
+
+## 2026-10-01 01:07:13.207Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Ver detalles"}
+
+## 2026-10-01 01:07:13.207Z navigate
+- url: http://localhost:3001/cliente/pedidos/ba992f6f-d264-4359-a94e-32faf5bd8a73
+- via: pushState
+
+## 2026-10-01 01:08:56.319Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Volver a mis pedidos"}
+
+## 2026-10-01 01:08:56.320Z navigate
+- url: http://localhost:3001/cliente/pedidos
+- via: pushState
+
+## 2026-10-01 01:09:06.672Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":"Ver detalles"}
+
+## 2026-10-01 01:09:06.672Z navigate
+- url: http://localhost:3001/cliente/pedidos/f4c5a377-a506-4031-b641-f3583a66994b
+- via: pushState
+
+## 2026-10-01 01:09:13.343Z click
+- element: {"tag":"a","role":null,"ariaLabel":null,"name":null,"type":null,"id":null,"placeholder":null,"label":null,"value":null,"valueLength":0,"text":""}
+
+## 2026-10-01 01:09:13.344Z navigate
+- url: http://localhost:3001/
+- via: pushState
+

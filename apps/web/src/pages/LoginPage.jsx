@@ -33,7 +33,7 @@ const LoginPage = () => {
           navigate('/empleado/dashboard');
           break;
         case 'cliente':
-          navigate('/cliente/dashboard');
+          navigate('/');
           break;
         default:
           navigate('/');
