@@ -10,6 +10,7 @@ import supabase from '@/lib/supabaseClient';
 import { useAuth } from '@/contexts/AuthContext.jsx';
 import { format } from 'date-fns';
 import { toast } from 'sonner';
+import { cambiarEstadoPedido } from '@/lib/services/pedidos';
 
 const PedidosAsignados = () => {
   const { currentUser } = useAuth();
@@ -45,13 +46,13 @@ const PedidosAsignados = () => {
 
   const handleUpdateEstado = async (pedidoId, nuevoEstado) => {
     try {
-      const { error } = await supabase.from('pedidos').update({ estado: nuevoEstado }).eq('id', pedidoId);
-      if (error) throw error;
+      // Por la RPC (queda auditado) y así el cliente recibe el email del cambio.
+      await cambiarEstadoPedido(pedidoId, nuevoEstado);
       toast.success('Estado actualizado correctamente');
       loadPedidos();
     } catch (err) {
       console.error('Error al actualizar estado:', err);
-      toast.error('Error al actualizar estado');
+      toast.error(err.message || 'Error al actualizar estado');
     }
   };
 

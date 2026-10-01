@@ -30,7 +30,7 @@ const Footer = () => {
             </p>
             <p className="text-sm leading-relaxed flex items-start gap-2">
               <MapPin className="w-4 h-4 mt-0.5 text-primary flex-shrink-0" />
-              Dos sucursales en Paraná, Entre Ríos
+              Antonio Crespo 1744 - Parana, Entre Ríos
             </p>
           </Reveal>
 

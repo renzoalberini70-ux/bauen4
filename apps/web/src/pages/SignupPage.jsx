@@ -19,10 +19,6 @@ const SignupPage = () => {
     email: '',
     password: '',
     passwordConfirm: '',
-    nombre: '',
-    apellido: '',
-    empresa: '',
-    telefono: '',
   });
 
   const handleSubmit = async (e) => {
@@ -50,10 +46,6 @@ const SignupPage = () => {
       const resultado = await signup({
         email: formData.email,
         password: formData.password,
-        nombre: formData.nombre,
-        apellido: formData.apellido,
-        empresa: formData.empresa,
-        telefono: formData.telefono,
       });
 
       if (resultado?.requiereConfirmacion) {
@@ -82,13 +74,13 @@ const SignupPage = () => {
       </Helmet>
 
       <div className="min-h-screen flex items-center justify-center bg-background px-4 py-12">
-        <Card className="w-full max-w-2xl">
+        <Card className="w-full max-w-md">
           <CardHeader className="text-center">
             <div className="flex justify-center mb-4">
               <Logo variante="completo" className="h-16" />
             </div>
             <CardTitle className="text-2xl font-bold">Crear cuenta</CardTitle>
-            <CardDescription>Completa el formulario para registrarte como cliente</CardDescription>
+            <CardDescription>Sólo necesitás tu email y una contraseña</CardDescription>
             <p className="text-xs text-muted-foreground mt-2">
               Las cuentas de empleado las crea únicamente el administrador.
             </p>
@@ -98,95 +90,55 @@ const SignupPage = () => {
             <form onSubmit={handleSubmit} className="space-y-4">
               {error && <ErrorAlert message={error} />}
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="email">Email *</Label>
-                  <Input
-                    id="email"
-                    type="email"
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    required
-                    placeholder="tu@email.com"
-                    className="text-foreground"
-                  />
-                </div>
-
-                <div className="space-y-2">
-                  <Label htmlFor="empresa">Empresa *</Label>
-                  <Input
-                    id="empresa"
-                    value={formData.empresa}
-                    onChange={(e) => setFormData({ ...formData, empresa: e.target.value })}
-                    required
-                    placeholder="Nombre de tu empresa"
-                    className="text-foreground"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="nombre">Nombre</Label>
-                  <Input
-                    id="nombre"
-                    value={formData.nombre}
-                    onChange={(e) => setFormData({ ...formData, nombre: e.target.value })}
-                    placeholder="Tu nombre"
-                    className="text-foreground"
-                  />
-                </div>
-
-                <div className="space-y-2">
-                  <Label htmlFor="apellido">Apellido</Label>
-                  <Input
-                    id="apellido"
-                    value={formData.apellido}
-                    onChange={(e) => setFormData({ ...formData, apellido: e.target.value })}
-                    placeholder="Tu apellido"
-                    className="text-foreground"
-                  />
-                </div>
-              </div>
-
               <div className="space-y-2">
-                <Label htmlFor="telefono">Teléfono</Label>
+                <Label htmlFor="email">Email</Label>
                 <Input
-                  id="telefono"
-                  value={formData.telefono}
-                  onChange={(e) => setFormData({ ...formData, telefono: e.target.value })}
-                  placeholder="+54 11 1234-5678"
+                  id="email"
+                  type="email"
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  required
+                  autoComplete="email"
+                  placeholder="tu@email.com"
                   className="text-foreground"
                 />
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="password">Contraseña *</Label>
-                  <Input
-                    id="password"
-                    type="password"
-                    value={formData.password}
-                    onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                    required
-                    placeholder="Mínimo 8 caracteres"
-                    className="text-foreground"
-                  />
-                </div>
-
-                <div className="space-y-2">
-                  <Label htmlFor="passwordConfirm">Confirmar contraseña *</Label>
-                  <Input
-                    id="passwordConfirm"
-                    type="password"
-                    value={formData.passwordConfirm}
-                    onChange={(e) => setFormData({ ...formData, passwordConfirm: e.target.value })}
-                    required
-                    placeholder="••••••••"
-                    className="text-foreground"
-                  />
-                </div>
+              <div className="space-y-2">
+                <Label htmlFor="password">Contraseña</Label>
+                <Input
+                  id="password"
+                  type="password"
+                  value={formData.password}
+                  onChange={(e) => setFormData({ ...formData, password: e.target.value })}
+                  required
+                  autoComplete="new-password"
+                  placeholder="Mínimo 8 caracteres"
+                  className="text-foreground"
+                />
               </div>
+
+              <div className="space-y-2">
+                <Label htmlFor="passwordConfirm">Repetí la contraseña</Label>
+                <Input
+                  id="passwordConfirm"
+                  type="password"
+                  value={formData.passwordConfirm}
+                  onChange={(e) => setFormData({ ...formData, passwordConfirm: e.target.value })}
+                  required
+                  autoComplete="new-password"
+                  placeholder="••••••••"
+                  className="text-foreground"
+                />
+              </div>
+
+              <p className="text-xs text-muted-foreground">
+                Al crear tu cuenta aceptás nuestra{' '}
+                <Link to="/privacidad" className="text-primary hover:underline">
+                  Política de privacidad
+                </Link>
+                .
+              </p>
 
               <Button type="submit" className="w-full transition-all duration-200 active:scale-[0.98]" disabled={loading}>
                 {loading ? 'Creando cuenta...' : 'Crear cuenta'}

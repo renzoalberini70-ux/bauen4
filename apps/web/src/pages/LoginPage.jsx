@@ -94,6 +94,11 @@ const LoginPage = () => {
                   placeholder="••••••••"
                   className="text-foreground"
                 />
+                <div className="text-right">
+                  <Link to="/recuperar-contrasena" className="text-sm text-primary hover:underline">
+                    ¿Olvidaste tu contraseña?
+                  </Link>
+                </div>
               </div>
 
               <Button type="submit" className="w-full transition-all duration-200 active:scale-[0.98]" disabled={loading}>

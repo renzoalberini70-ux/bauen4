@@ -1,4 +1,5 @@
 import supabase from '@/lib/supabaseClient';
+import { avisar } from '@/lib/services/notificaciones';
 
 /**
  * Solicitudes (cotizaciones). El navegador manda SOLO producto_id y cantidad:
@@ -19,12 +20,15 @@ export const crearSolicitud = async (items, notas = '', clienteId = null) => {
   });
 
   if (error) throw error;
+  // Email a la empresa + confirmación al cliente (no frena si falla).
+  if (data?.id) avisar('solicitud_nueva', { pedido_id: data.id });
   return data;
 };
 
 export const cancelarSolicitud = async (pedidoId) => {
   const { data, error } = await supabase.rpc('rpc_cancelar_solicitud', { p_pedido_id: pedidoId });
   if (error) throw error;
+  avisar('solicitud_cancelada', { pedido_id: pedidoId });
   return data;
 };
 
@@ -35,6 +39,8 @@ export const cambiarEstadoPedido = async (pedidoId, estado, notasInternas = null
     p_notas_internas: notasInternas,
   });
   if (error) throw error;
+  // Email al cliente con el nuevo estado (no frena si falla).
+  avisar('estado_solicitud', { pedido_id: pedidoId });
   return data;
 };
 

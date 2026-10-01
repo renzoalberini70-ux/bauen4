@@ -71,7 +71,7 @@ const ContenidoSobreNosotros = ({ enInicio = false }) => {
                 Nuestra historia y trayectoria
               </h2>
               <p className="text-base text-muted-foreground mb-6 leading-relaxed">
-                Fundada hace más de una década, BAUEN nació de la necesidad de establecer una cadena de suministro transparente y eficiente. Comenzamos como una pequeña operación de logística y hoy somos un distribuidor clave a nivel nacional.
+                Fundada hace más de 30 años, BAUEN nació de la necesidad de establecer una cadena de suministro transparente y eficiente. Comenzamos como un pequeño negocio familiar y, gracias a nuestro compromiso con la calidad y la satisfacción del cliente, hemos crecido hasta convertirnos en un referente en el sector de importaciones y distribución.
               </p>
               <StaggerGroup className="space-y-4" stagger={0.1}>
                 {['Más de 30 años en el mercado'].map((item, i) => (

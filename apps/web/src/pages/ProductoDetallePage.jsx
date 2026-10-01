@@ -4,7 +4,6 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
-import ProductoPlaceholder from '@/components/ProductoPlaceholder.jsx';
 import ErrorAlert from '@/components/ErrorAlert.jsx';
 import LoadingSpinner from '@/components/LoadingSpinner.jsx';
 import { Button } from '@/components/ui/button';
@@ -114,27 +113,20 @@ const ProductoDetallePage = () => {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4 }}
-                className="grid grid-cols-1 lg:grid-cols-2 gap-10"
+                className={producto.imagen && !imagenRota ? 'grid grid-cols-1 lg:grid-cols-2 gap-10' : 'max-w-3xl'}
               >
-                <Card className="overflow-hidden">
-                  <div className="aspect-square bg-muted">
-                    {producto.imagen && !imagenRota ? (
+                {producto.imagen && !imagenRota && (
+                  <Card className="overflow-hidden">
+                    <div className="aspect-square bg-muted">
                       <img
                         src={producto.imagen}
                         alt={producto.nombre}
                         className="w-full h-full object-cover"
                         onError={() => setImagenRota(true)}
                       />
-                    ) : (
-                      <ProductoPlaceholder producto={producto} />
-                    )}
-                  </div>
-                  {(!producto.imagen || imagenRota) && (
-                    <p className="text-xs text-muted-foreground text-center py-3 px-4">
-                      Esta es una ilustración representativa de la categoría, todavía no tenemos la foto real de este artículo.
-                    </p>
-                  )}
-                </Card>
+                    </div>
+                  </Card>
+                )}
 
                 <div>
                   <div className="flex flex-wrap items-center gap-2 mb-3">

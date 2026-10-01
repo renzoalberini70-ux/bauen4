@@ -11,6 +11,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Button } from '@/components/ui/button';
 import { Mail, Phone, MapPin, Send, Loader2, MessageCircle, Globe, Building } from 'lucide-react';
 import { toast } from 'sonner';
+import { enviarContacto } from '@/lib/services/notificaciones';
 
 const ContactPage = () => {
   const [loading, setLoading] = useState(false);
@@ -18,19 +19,30 @@ const ContactPage = () => {
     name: '',
     email: '',
     company: '',
-    message: ''
+    message: '',
+    sitio_web: '', // campo trampa anti-spam: los humanos no lo ven
   });
 
-  const handleSubmit = (e) => {
+  // Antes el formulario simulaba el envío y el mensaje no llegaba a ningún
+  // lado. Ahora lo guarda en la base y le manda un email a ventas.
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-    
-    // Simulate sending message
-    setTimeout(() => {
-      setLoading(false);
+    try {
+      await enviarContacto({
+        nombre: formData.name,
+        email: formData.email,
+        empresa: formData.company,
+        mensaje: formData.message,
+        sitio_web: formData.sitio_web,
+      });
       toast.success('Mensaje enviado. Nos pondremos en contacto pronto.');
-      setFormData({ name: '', email: '', company: '', message: '' });
-    }, 1500);
+      setFormData({ name: '', email: '', company: '', message: '', sitio_web: '' });
+    } catch (err) {
+      toast.error(err.message || 'No se pudo enviar el mensaje. Probá de nuevo.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -82,8 +94,7 @@ const ContactPage = () => {
                         </div>
                         <div>
                           <p className="text-sm font-medium text-foreground">Sucursales</p>
-                          <p className="text-muted-foreground">Dos sucursales en Paraná,</p>
-                          <p className="text-muted-foreground">Entre Ríos</p>
+                          <p className="text-muted-foreground">Antonio Crespo 1744 - Parana, Entre Ríos</p>
                         </div>
                       </div>
                     </StaggerItem>
@@ -181,6 +192,19 @@ const ContactPage = () => {
                 <Card className="shadow-lg border-0 bg-card glow-on-hover">
                   <CardContent className="p-8">
                     <form onSubmit={handleSubmit} className="space-y-6">
+                      {/* Campo trampa: invisible para las personas, los bots de spam lo completan. */}
+                      <div aria-hidden="true" className="absolute -left-[9999px] w-px h-px overflow-hidden">
+                        <label htmlFor="sitio_web">No completar</label>
+                        <input
+                          id="sitio_web"
+                          name="sitio_web"
+                          type="text"
+                          tabIndex={-1}
+                          autoComplete="off"
+                          value={formData.sitio_web}
+                          onChange={(e) => setFormData({ ...formData, sitio_web: e.target.value })}
+                        />
+                      </div>
                       <div className="grid sm:grid-cols-2 gap-6">
                         <div className="space-y-2">
                           <Label htmlFor="name">Nombre completo</Label>

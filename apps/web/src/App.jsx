@@ -18,6 +18,9 @@ import ProductoDetallePage from '@/pages/ProductoDetallePage.jsx';
 import AboutPage from '@/pages/AboutPage.jsx';
 import ContactPage from '@/pages/ContactPage.jsx';
 import NotFoundPage from '@/pages/NotFoundPage.jsx';
+import RecuperarContrasenaPage from '@/pages/RecuperarContrasenaPage.jsx';
+import RestablecerContrasenaPage from '@/pages/RestablecerContrasenaPage.jsx';
+import PrivacidadPage from '@/pages/PrivacidadPage.jsx';
 
 // Paneles: lazy. Un cliente no necesita descargar el panel de administración,
 // que es la parte más pesada del bundle.
@@ -71,6 +74,9 @@ const RutasAnimadas = () => {
           <Route path="/catalogo/:sku" element={<Transicion><ProductoDetallePage /></Transicion>} />
           <Route path="/sobre-nosotros" element={<Transicion><AboutPage /></Transicion>} />
           <Route path="/contacto" element={<Transicion><ContactPage /></Transicion>} />
+          <Route path="/recuperar-contrasena" element={<Transicion><RecuperarContrasenaPage /></Transicion>} />
+          <Route path="/restablecer-contrasena" element={<RestablecerContrasenaPage />} />
+          <Route path="/privacidad" element={<Transicion><PrivacidadPage /></Transicion>} />
 
           {/* Cliente */}
           <Route path="/cliente/dashboard" element={protegida(['cliente'], ClienteDashboardPage)} />

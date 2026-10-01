@@ -5,7 +5,6 @@ import { Card, CardContent, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
-import ProductoPlaceholder from '@/components/ProductoPlaceholder.jsx';
 import { formatearPrecio, tienePrecio, unidadInfo } from '@/lib/formato';
 import { ShoppingCart, Check, MessageCircle } from 'lucide-react';
 
@@ -27,9 +26,8 @@ import { ShoppingCart, Check, MessageCircle } from 'lucide-react';
 const ProductCard = ({ product, onAddToCart }) => {
   const [cantidad, setCantidad] = useState(1);
   const [recienAgregado, setRecienAgregado] = useState(false);
-  // Si la URL de la imagen real falla (404, dominio caído, etc.), se cae al
-  // instante a la ilustración por categoría. Así nunca queda el ícono de
-  // "imagen rota" del navegador ni un cuadro en blanco.
+  // Si la URL de la imagen real falla (404, dominio caído, etc.), la foto se
+  // oculta y la tarjeta queda sólo con texto, sin ícono de "imagen rota".
   const [imagenRota, setImagenRota] = useState(false);
 
   const unidad = unidadInfo(product.unidad_venta);
@@ -51,9 +49,11 @@ const ProductCard = ({ product, onAddToCart }) => {
       className="h-full"
     >
       <Card className="h-full flex flex-col overflow-hidden transition-shadow duration-300 hover:shadow-xl glow-on-hover">
-        <Link to={`/catalogo/${product.sku}`} className="block">
-          <div className="aspect-square overflow-hidden rounded-t-xl relative bg-muted">
-            {hayImagenReal ? (
+        {/* Foto: sólo si el producto tiene una real. Sin foto, la tarjeta
+            muestra directamente código, nombre y precio. */}
+        {hayImagenReal && (
+          <Link to={`/catalogo/${product.sku}`} className="block">
+            <div className="aspect-square overflow-hidden rounded-t-xl relative bg-muted">
               <motion.img
                 whileHover={{ scale: 1.08 }}
                 transition={{ duration: 0.45, ease: 'easeOut' }}
@@ -63,30 +63,30 @@ const ProductCard = ({ product, onAddToCart }) => {
                 className="w-full h-full object-cover"
                 onError={() => setImagenRota(true)}
               />
-            ) : (
-              <ProductoPlaceholder producto={product} />
-            )}
-
-            <div className="absolute top-2 left-2 flex flex-col gap-1 items-start">
-              <Badge variant="secondary" className="font-mono text-[11px]">
-                {product.sku}
-              </Badge>
-              {product.terminacion && (
-                <Badge variant="outline" className="bg-background/80 text-[11px]">
-                  {product.terminacion}
-                </Badge>
+              {product.activo === false && (
+                <div className="absolute inset-0 bg-background/70 flex items-center justify-center backdrop-blur-[1px]">
+                  <Badge variant="destructive">No disponible</Badge>
+                </div>
               )}
             </div>
-
-            {product.activo === false && (
-              <div className="absolute inset-0 bg-background/70 flex items-center justify-center backdrop-blur-[1px]">
-                <Badge variant="destructive">No disponible</Badge>
-              </div>
-            )}
-          </div>
-        </Link>
+          </Link>
+        )}
 
         <CardContent className="flex-1 p-4">
+          <div className="flex flex-wrap gap-1.5 mb-3">
+            <Badge variant="secondary" className="font-mono text-[11px]">
+              {product.sku}
+            </Badge>
+            {product.terminacion && (
+              <Badge variant="outline" className="text-[11px]">
+                {product.terminacion}
+              </Badge>
+            )}
+            {product.activo === false && !hayImagenReal && (
+              <Badge variant="destructive" className="text-[11px]">No disponible</Badge>
+            )}
+          </div>
+
           <Link to={`/catalogo/${product.sku}`}>
             <h3 className="text-base font-semibold text-foreground mb-1 leading-snug line-clamp-2 hover:text-primary transition-colors">
               {product.nombre}
